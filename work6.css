@@ -1,0 +1,12 @@
+.boxbox{
+   
+    background-color: rgb(208, 146, 24);
+    padding: 20px;
+    text-align: center;
+    border: 1px solid rgb(219, 197, 197);
+}
+.container{
+     display: grid;
+    grid-template-columns: 100px 100px 100px;
+    
+}
